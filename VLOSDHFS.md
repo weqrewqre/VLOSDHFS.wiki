@@ -1,0 +1,2 @@
+VLOSDHFS is a very creative challenge. In a variety of strange like a kaleidoscope of entry elements keen judgment eyes see the image right or wrong. This sounds like a very easy task, but under the rules of the time limit, we can make some errors of judgment. What we need to do is reduce those mistakes. VLOSDHFS is designed to train us in this aspect.
+![Simulator Screenshot - iPhone 8 Plus - 2024-06-03 at 14 21 02](https://github.com/weqrewqre/VLOSDHFS/assets/157354431/961b2bb0-2a61-4ac6-a6da-084679155de2)
